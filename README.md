@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Prakashmonis05/Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3794-reverse-string-prefix](https://github.com/Prakashmonis05/Practice/tree/master/3794-reverse-string-prefix) |
 | [3856-trim-trailing-vowels](https://github.com/Prakashmonis05/Practice/tree/master/3856-trim-trailing-vowels) |
+| [3894-traffic-signal-color](https://github.com/Prakashmonis05/leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Prakashmonis05/Practice/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Prakashmonis05/Practice/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2562-find-the-array-concatenation-value](https://github.com/Prakashmonis05/Practice/tree/master/2562-find-the-array-concatenation-value) |
+| [3894-traffic-signal-color](https://github.com/Prakashmonis05/leetcode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Prakashmonis05/Practice/tree/master/3959-check-good-integer) |
 | [4020-elevator-requests-i](https://github.com/Prakashmonis05/Practice/tree/master/4020-elevator-requests-i) |
 ## Hash Table
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Prakashmonis05/Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Prakashmonis05/Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3871-count-commas-in-range-ii](https://github.com/Prakashmonis05/Practice/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Prakashmonis05/leetcode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Prakashmonis05/Practice/tree/master/3959-check-good-integer) |
 ## Two Pointers
 |  |
